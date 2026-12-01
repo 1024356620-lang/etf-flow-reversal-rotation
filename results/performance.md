@@ -1,3 +1,5 @@
+> **历史版本说明（2026-12-02）**：本页保留旧实验，仅用于追溯。当前简历方案、费用后结果与复现命令以[当前首页](../README.md)及 `project.py report/verify` 为准；不要将本页数字当作最新成果。
+
 # 策略绩效
 
 - 配置：`flow_filter_mode='absolute'`，`min_etf_size=5e8`，`top_n=5`，`cost_rate=0.001`，`sort_col='flow_pct'`，无 fallback

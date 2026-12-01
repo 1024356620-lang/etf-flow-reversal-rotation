@@ -1,0 +1,29 @@
+{
+  "status": "fixed before computing this extension's returns",
+  "primary_question": "Can lower turnover preserve net returns? Is existing performance dependent on 2025?",
+  "baseline": "previous clean_A; unchanged candidates, monthly dates, negative-flow eligibility, category counts and 20% slot weights",
+  "variants": {
+    "buffer1": "Within each broad/nonbroad category with k baseline slots, retain eligible incumbents ranked <=k+1; if too many retain best k; fill remaining slots by current flow rank. Incumbents must still have flow<=0 and pass all baseline eligibility.",
+    "buffer2": "Same with cutoff k+2; sensitivity only, not optimized after observing returns.",
+    "skip_same": "Baseline selections; if target dictionary equals preceding month, skip re-equalization entirely. Otherwise execute full baseline target. Weights may drift between executed rebalances.",
+    "buffer1_skip": "buffer1 selection plus skip_same rule. Conditional category budgets are matched only on executed rebalance dates."
+  },
+  "costs_bps": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "controls": "Previously fixed equal_matched and reversal_matched, same baseline monthly slot budgets; baseline and buffer1/buffer2 match category budgets every month; skip variants can drift",
+  "periods": [
+    "full",
+    "2019-2024",
+    "2025-2026Jan",
+    "exclude2025",
+    "each single year omitted in turn"
+  ],
+  "omission_method": "Omit that year's daily returns from already simulated paths, compound remaining observations and annualize by252/n. This is a descriptive contribution diagnostic, not rerunning a tradable path, not out-of-sample; do not report stitched drawdown as risk.",
+  "statistics": "Monthly paired differences, HAC lag3; full and exclude2025 windows, baseline plus four variants vs equal/reversal and four variants vs baseline; Holm across all28 tests; no significance selection",
+  "selection_policy": "Report every variant; no parameter search or new promoted strategy based on hindsight",
+  "limitations": "All history previously observed; source metadata, holder publication proxy and broad classification limitations from UPGRADE_GUIDE persist. No new market data or genuine prospective validation."
+}

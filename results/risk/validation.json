@@ -1,0 +1,70 @@
+{
+  "risk_behavior_tests": 3,
+  "signal_prefix_invariance": true,
+  "baseline_nav_max_error": 4.440892098500626e-16,
+  "independent_ledgers": [
+    {
+      "strategy": "baseline",
+      "max_error": 5.204725539442734e-13
+    },
+    {
+      "strategy": "fixed90",
+      "max_error": 5.750955267558311e-13
+    },
+    {
+      "strategy": "fixed80",
+      "max_error": 8.875122858853501e-13
+    },
+    {
+      "strategy": "vol15",
+      "max_error": 7.218670106112768e-13
+    },
+    {
+      "strategy": "vol20",
+      "max_error": 7.58726415028832e-13
+    },
+    {
+      "strategy": "vol25",
+      "max_error": 6.397105067890152e-13
+    },
+    {
+      "strategy": "fast_vol20",
+      "max_error": 6.861178292183467e-13
+    },
+    {
+      "strategy": "trend120",
+      "max_error": 6.692424392440444e-13
+    },
+    {
+      "strategy": "vol20_trend",
+      "max_error": 7.993605777301127e-13
+    },
+    {
+      "strategy": "hindsight_constant_vol15",
+      "max_error": 1.9451107391432743e-13
+    },
+    {
+      "strategy": "hindsight_constant_vol20",
+      "max_error": 6.585842982076429e-13
+    },
+    {
+      "strategy": "hindsight_constant_vol25",
+      "max_error": 1.0382805726294464e-12
+    },
+    {
+      "strategy": "hindsight_constant_fast_vol20",
+      "max_error": 6.488143355909415e-13
+    },
+    {
+      "strategy": "hindsight_constant_trend120",
+      "max_error": 1.0125233984581428e-12
+    },
+    {
+      "strategy": "hindsight_constant_vol20_trend",
+      "max_error": 5.322409180053e-13
+    }
+  ],
+  "prior_results_unchanged": true,
+  "frozen_events": 0,
+  "protocol_sha256": "40b08e88963a3d54718423c0d20fb4215f709a8f025e4c86490aca8a5d2f5947"
+}

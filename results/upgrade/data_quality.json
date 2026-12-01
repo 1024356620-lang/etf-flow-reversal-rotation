@@ -1,0 +1,11 @@
+{
+  "observed_etf_day_pairs": 418133,
+  "observed_rows_without_adjacent_pair": 594,
+  "index_days_below_80pct_coverage": 0,
+  "missing_coverage_index_days_with_size": 277,
+  "canonical_indices": 285,
+  "corrected_broad_codes": [
+    "399989",
+    "399975"
+  ]
+}

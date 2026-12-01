@@ -1,0 +1,31 @@
+{
+  "baseline_nav_max_error": 4.440892098500626e-16,
+  "prefix_invariance": true,
+  "matched_category_checks": 850,
+  "previous_outputs_unchanged": true,
+  "signal_dates_strictly_prior": true,
+  "independent_ledgers": [
+    {
+      "strategy": "baseline",
+      "ledger_error": 1.3322676295501878e-15
+    },
+    {
+      "strategy": "buffer1",
+      "ledger_error": 8.881784197001252e-16
+    },
+    {
+      "strategy": "buffer2",
+      "ledger_error": 6.661338147750939e-16
+    },
+    {
+      "strategy": "skip_same",
+      "ledger_error": 1.3322676295501878e-15
+    },
+    {
+      "strategy": "buffer1_skip",
+      "ledger_error": 8.881784197001252e-16
+    }
+  ],
+  "total_frozen_events": 0,
+  "protocol_sha256": "f821983d58ca0f86d5c75a7de7bf443d8e96d43cf42cacbd6395b5d07f9a481a"
+}

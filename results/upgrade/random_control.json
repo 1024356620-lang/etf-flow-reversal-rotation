@@ -1,0 +1,8 @@
+{
+  "n": 100,
+  "annual_return_percentile": 0.98,
+  "random_return_p05": 0.049137789325021,
+  "random_return_median": 0.0809959767051236,
+  "random_return_p95": 0.1203298964152556,
+  "interpretation": "descriptive conditional on flow-derived position counts; not an independent statistical p-value"
+}

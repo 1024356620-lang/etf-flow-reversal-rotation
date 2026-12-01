@@ -1,0 +1,31 @@
+{
+  "calendar_days": 1719,
+  "first_date": "2019-01-02",
+  "last_date": "2026-01-30",
+  "mapped_etfs": 755,
+  "mapped_indices": 287,
+  "raw_etf_rows": 449759,
+  "missing_raw_share_rows": 0,
+  "missing_raw_close_rows": 0,
+  "holder_actual_publication_date_available": false,
+  "holder_date_proxy": "report end + 2 calendar months; sensitivity at 3 and 4 months planned",
+  "mapping_scope": "Current ETF metadata snapshot; historical tracking-index changes and delisted ETF completeness unverified",
+  "archive_max_error": 9.996344030316351e-17,
+  "base_config": {
+    "start_date": "2019-01-01",
+    "end_date": "2026-01-31",
+    "rebalance_freq": "M",
+    "top_n": 5,
+    "factor_window": 10,
+    "factor_min_periods": 5,
+    "min_etf_size": 500000000.0,
+    "max_inst_ratio": 0.7,
+    "inst_lag_months": 2,
+    "cost_rate": 0.001,
+    "min_broad_n": 3,
+    "max_per_sector": 99,
+    "flow_filter_mode": "absolute",
+    "signal_lag": "t1",
+    "risk_free_rate": 0.0
+  }
+}

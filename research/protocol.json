@@ -1,0 +1,23 @@
+{
+  "status": "frozen before inspecting upgraded performance",
+  "period": "2019-01-02 to 2026-01-30; all historical, exploratory, not fresh out of sample",
+  "signal": "10-day sum of flow/previous known AUM, >=5 observations; >=80% previous AUM coverage per day; only adjacent observed trading-day shares/price pairs; T-1 information",
+  "eligibility": "known AUM >500m, mean latest available per-ETF institution ratio <70%, 21 consecutive observed index closes for every compared candidate",
+  "holder": "report end +2 months proxy, sensitivities +3/+4; no actual announcement dates",
+  "mapping": "static current metadata; canonicalize 399300/399905; corrected broad labels remove confirmed medical 399989 and securities 399975; other original labels retained and unverified",
+  "selection": "negative-flow top5, minimum3 broad where available, maximum2 non-broad when broad scarce; 20% per position; monthly first trading day close",
+  "controls": [
+    "same gross and broad/nonbroad budget equal weight",
+    "same counts lowest 20-day returns",
+    "same counts flow rank residual after contemporaneous return rank regression",
+    "gross-only equal weight",
+    "no sign threshold",
+    "no broad quota",
+    "100 deterministic random portfolios with same category counts"
+  ],
+  "sensitivities": "holder lag3/4, signal lag2, minimum8 valid flow observations; all reported without selecting best",
+  "cost": "one-way long costs 0/10/25/50bps; exact self-financing cash/share engine; missing quotes frozen and marked at latest past quote",
+  "risk": "80% scaling, then 50% of long exposure short 000300 index proxy; short trade cost2bps; annual short-notional drag0/2/4%; no futures execution claim",
+  "statistics": "monthly paired differences, HAC lag3, moving-block bootstrap length3 2000 draws, Holm across three comparisons; random percentile descriptive",
+  "limitations": "price indices not ETF total returns; no dividends/ETF tracking error, historical metadata completeness or actual disclosure dates; all data already observed"
+}

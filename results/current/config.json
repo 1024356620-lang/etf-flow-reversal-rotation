@@ -1,0 +1,25 @@
+{
+  "description": "ETF; 2019-01-02 to2026-01-30; one-way10bps; annualization252/n; main vol20_trend",
+  "checks": [
+    [
+      "vol20_trend",
+      "annual_return",
+      "11.65%"
+    ],
+    [
+      "vol20_trend",
+      "sharpe",
+      "0.74"
+    ],
+    [
+      "vol20_trend",
+      "max_drawdown",
+      "-39.11%"
+    ],
+    [
+      "baseline",
+      "max_drawdown",
+      "-49.52%"
+    ]
+  ]
+}

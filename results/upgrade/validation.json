@@ -1,0 +1,10 @@
+{
+  "accounting_unit_tests": 7,
+  "prefix_invariance_cutoff": "2023-12-29",
+  "prefix_invariance_passed": true,
+  "signal_dates_strictly_prior": true,
+  "independent_ledgers_replayed": 18,
+  "matched_control_month_checks": 8755,
+  "original_source_hashes_unchanged": true,
+  "archive_max_error": 9.996344030316351e-17
+}

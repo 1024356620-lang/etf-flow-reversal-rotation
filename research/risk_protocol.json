@@ -1,0 +1,31 @@
+{
+  "status": "frozen before this extension's performance calculation",
+  "benchmark": "existing clean_A, unchanged monthly security selection and relative weights",
+  "evaluation_rule": "Illustrative acceptable tradeoff: annual return loss <=2 percentage points and maximum drawdown magnitude improvement >=5 percentage points versus baseline, at10bps; threshold is an evaluation preference, not optimized parameter",
+  "rules": {
+    "fixed90": "scale baseline targets by0.9",
+    "fixed80": "scale baseline targets by0.8",
+    "vol15": "min(1,max(0.4,0.15 / trailing60-day annualized volatility of unscaled zero-cost baseline shadow returns)); minimum40 observations; lag1 trading day",
+    "vol20": "same, annual volatility target20%",
+    "vol25": "same, annual volatility target25%",
+    "fast_vol20": "20% divided by maximum of20-day(min20) and60-day(min40) vol; both available; same cap/floor and lag",
+    "trend120": "scale0.5 when previous-trading-day000300 close below trailing120-trading-day simple moving average, else1; minimum120 observed closes; warmup1",
+    "vol20_trend": "minimum of vol20 and trend120 multipliers"
+  },
+  "execution": "All multipliers fixed at first trading day of each month close, same schedule as baseline. Entire information set including risk signals is from previous trading day. No intra-month stop, futures or leverage. Unavailable risk indicator means multiplier1. Cash has zero interest.",
+  "costs_bps": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "periods": [
+    "full",
+    "2019-2024",
+    "2025-2026Jan",
+    "exclude2025 return-contribution diagnostic",
+    "individual years"
+  ],
+  "comparison": "fixed80/fixed90 separate mere exposure reduction from dynamic timing; full-sample average multiplier matched constant control is descriptive attribution only, explicitly hindsight and not an implementable preselected strategy",
+  "reporting": "Report all variants, not only acceptable/best results. No further parameter search after results. Drawdown is historical, not a guaranteed ceiling. All historical observations already seen; not prospective OOS. Existing source limitations persist."
+}

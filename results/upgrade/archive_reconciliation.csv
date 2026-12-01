@@ -1,0 +1,16 @@
+strategy,field,max_error
+A,market_ret,9.974659986866641e-17
+A,cost,9.996344030316351e-17
+A,net_ret,9.974659986866641e-17
+A,cash_weight,8.326672684688674e-17
+A,n_holdings,0.0
+B,market_ret,9.974659986866641e-17
+B,cost,9.996344030316351e-17
+B,net_ret,9.974659986866641e-17
+B,cash_weight,0.0
+B,n_holdings,0.0
+C,market_ret,9.974659986866641e-17
+C,cost,9.996344030316351e-17
+C,net_ret,9.996344030316351e-17
+C,cash_weight,8.326672684688674e-17
+C,n_holdings,0.0

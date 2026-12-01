@@ -1,0 +1,25 @@
+{
+  "source": "<LOCAL_PATH_NOT_PUBLISHED>",
+  "raw_sha256": {
+    "ETF.csv": "1d3fc95bdd0d1ab199b3f75228b46795a092717f2d48310bd78bd3f87a843dbe",
+    "Fund_HolderStructure.csv": "93dac39ff727e4fb6bb01a171bead9d940bdc47d92fc3c056e93acb53790ce37",
+    "csmar_index_daily_clean.csv": "6a6f7f9df6a6a532f51e7e1c7c543354855049b9a0db281728550a96cc0d2154",
+    "FUND_MKT_Quotation.csv": "f1647e9cba6904003de8b7e0fe1c865a566ee09f8a9dbf23b3887eed10e45d8e",
+    "FUND_MKT_Quotation1.csv": "39e91c87c88b5d3c97ad7c8d7407b726a616820398562d73b7686218ed8c4516",
+    "FUND_MKT_Quotation2.csv": "0921eea9ad3b6d01ba18ed3626f739e484e57581ab141d1be89c0be4661756fe",
+    "FUND_MKT_Quotation3.csv": "0fee68020713fcd687c0129bd6e10222eacec2385b18ef0f442863e63cfa6743"
+  },
+  "source_sha256": {
+    "src\\backtest.py": "2488a2bdeb81db3e980840ed0b98a6c2a49d129fe4cbce1413b357ed1f6cf9fd",
+    "src\\config.py": "2243a5f6b20443aa70493ea32cdc0cbb1a15586db40faad0eb9af16d47869df2",
+    "src\\data_loader.py": "7a0be27190375c044bdbbb12d5bca3a475b83bdae0b6d5dd86bec9287f9fb1eb",
+    "src\\factor.py": "a30a1007411847787f5179e4ad1bde31c3867c2b7e7485a7b42e45e880a9f480",
+    "src\\hedge_experiment.py": "9cd5cbb99757d40b23d74bb927edae69cd6fcde41cbc3c940f7411cecc9056b1",
+    "src\\performance.py": "267f38a7001f957e07619e475a36890546b8da400f8d7d0dd5e9f17156ee0555",
+    "src\\pipeline.py": "c7280f29e14efc7040695e342063bc44a79d838a16e69348fa055d22af2a4cea",
+    "src\\selector.py": "a9b88f484a36be40786aa2099906be96511e980381b552ccbe56a7e25aed7a52",
+    "src\\strategy.py": "2d929b36d816101ea59d5930d952c9bcf078ab0f7df23e8009f31b9ae91017f4",
+    "src\\universe.py": "cf2af91f2410afd94dababb96a1475b6c06deecc8b9c016a7264779520f01ee5",
+    "src\\_init_.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
